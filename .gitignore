@@ -5,5 +5,7 @@
 .idea/
 samples_during_training/
 final_generated_dataset_num_1/
+final_generated_dataset_num_2/
 final_generated_dataset/
 notebooks/inception-2015-12-05.pt
+fid_charts/
